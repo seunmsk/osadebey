@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Osadebey | Producer · Mix Engineer · Artiste</title>
 <meta name="description" content="Osadebey: Lagos-based music producer, mixing & mastering engineer and artiste with 120+ credits. Book a session.">
-<link rel="canonical" href="https://osadebey.pages.dev/">
+<link rel="canonical" href="https://osadebey.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -95,6 +95,12 @@ section.block{padding:120px 0}
 .tags{display:flex;gap:6px;flex-wrap:wrap}
 .tag{font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;padding:5px 9px;border-radius:99px;background:rgba(0,0,0,.35);border:1px solid rgba(241,232,218,.18)}
 .card .yr{font-family:var(--mono);font-size:.72rem;color:var(--muted)}
+.card.sleeve{padding:0;justify-content:flex-start}
+.card .sl{width:100%;aspect-ratio:1/1;object-fit:cover;flex:none;transition:transform .5s}
+.card.sleeve:hover .sl{transform:scale(1.03)}
+.card.sleeve .sb{padding:20px 24px 24px;background:var(--bg2)}
+.card.sleeve .tags{margin-bottom:14px}
+.card.sleeve h3{font-size:1.8rem}
 .card.cover{min-height:360px}
 .card .cv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%;z-index:0}
 .card.cover::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(12,10,9,.92) 0%,rgba(12,10,9,.6) 45%,rgba(12,10,9,.1) 100%)}
@@ -253,15 +259,15 @@ footer{border-top:1px solid var(--line);padding:60px 0 40px}
       <div><div class="yr">2026 · Album</div><h3>I Speak Lion</h3><div class="who">TY Bello</div>
       <p class="note">"It was a privilege to be in the room and to be part of the village that made this masterpiece."</p></div>
     </article>
-    <article class="card reveal">
-      <div class="art" style="background:radial-gradient(circle at 85% 20%,rgba(210,86,30,.55),transparent 55%),linear-gradient(135deg,#2a160c,#120c08)"></div>
-      <div class="tags"><span class="tag">Produced</span><span class="tag">Mixed</span><span class="tag">Mastered</span></div>
-      <div><div class="yr">2026</div><h3>Sweet Sensation</h3><div class="who">Naffymar</div></div>
+    <article class="card sleeve reveal">
+      <img class="sl" src="img/sweet-sensation.jpg" alt="Sweet Sensation cover art by Naffymar">
+      <div class="sb"><div class="tags"><span class="tag">Produced</span><span class="tag">Mixed</span><span class="tag">Mastered</span></div>
+      <div class="yr">2026</div><h3>Sweet Sensation</h3><div class="who">Naffymar</div></div>
     </article>
-    <article class="card reveal">
-      <div class="art" style="background:radial-gradient(circle at 20% 80%,rgba(232,137,58,.4),transparent 60%),#16110d"></div>
-      <div class="tags"><span class="tag">Produced</span><span class="tag">Composed</span><span class="tag">Lyrics</span></div>
-      <div><div class="yr">2025</div><h3>Early Momo</h3><div class="who">Spy Shitta</div></div>
+    <article class="card sleeve reveal">
+      <img class="sl" src="img/early-momo.jpg" alt="Early Momo cover art by Spy Shitta">
+      <div class="sb"><div class="tags"><span class="tag">Produced</span><span class="tag">Composed</span><span class="tag">Lyrics</span></div>
+      <div class="yr">2025</div><h3>Early Momo</h3><div class="who">Spy Shitta</div></div>
     </article>
     <article class="card reveal">
       <div class="art" style="background:linear-gradient(160deg,#3a2414,#0f0b08 70%)"></div>
